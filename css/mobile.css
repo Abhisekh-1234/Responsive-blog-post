@@ -1,0 +1,44 @@
+@media  screen and (max-width:900px) {
+    .navigation{
+        display: flex;
+        flex-direction: column;
+    }
+    .content-right{
+        display: none;
+    }
+    .row{
+        display: flex;
+        flex-direction: column;
+    }
+    .home-article{
+        display: flex;
+        flex-direction: column;
+    }
+    /* .year-select{
+        font-size: 10px;
+        top: 40px;
+        display: flex;
+        left: 90vw;
+        flex-direction: column;
+        
+    }
+    .year-select div{
+        margin:0;
+    } */
+    .year-select{
+    display: flex;
+    position: static;
+    /* left: 780px; */
+    flex-direction: row;
+    justify-content: flex-end;
+    }
+    .head,.first,.second{
+        padding: 0 3px;
+    }
+    .form-box input,textarea{
+        width: 70vw;
+    }
+    .contact-content{
+        height: 70vh;
+    }
+}
